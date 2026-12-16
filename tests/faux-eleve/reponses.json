@@ -1,0 +1,21 @@
+{
+  "_note": "FAUX ÉLÈVE pour tester l'installation. Tout est inventé.",
+  "prenom": "Léo Test",
+  "niveau": "Débutant, je pars de zéro ou presque",
+  "niche": "Coaching sportif en ligne",
+  "cible": "18-25 ans étudiants qui veulent se remettre au sport",
+  "offre": "Accompagnement 1 à 1 de 8 semaines",
+  "prix": "500 à 2 000 €",
+  "ca_actuel": "Moins de 1 000 €",
+  "objectif": "3 000 €/mois",
+  "reseaux": ["Instagram", "TikTok"],
+  "volume": 20,
+  "repartition": "14 Instagram + 6 TikTok",
+  "materiel": ["Juste mon téléphone", "Une lumière"],
+  "formats_ok": ["Face caméra seul", "Écran ou texte à l'écran"],
+  "langues": ["Français", "Anglais"],
+  "heure_veille": "7 h",
+  "concurrents": [{"pseudo": "exemple.coach", "reseau": "Instagram", "type": "niche"}, "exemple.business"],
+  "cta": "Commente FORME et je t'envoie mon programme de 7 jours",
+  "exclusions": ["Vidéos à plusieurs (podcast, interview)", "Luxe et frime"]
+}

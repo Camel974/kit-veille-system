@@ -1,0 +1,33 @@
+{
+  "_note": "EXEMPLE FICTIF : comptes et chiffres inventés pour montrer le format. Une vraie veille ne contient que des chiffres relus sur les pages.",
+  "date": "2026-12-16",
+  "heure": "07:20",
+  "mode": "débutant",
+  "objectif": 20,
+  "comptes_lus": 12,
+  "pourquoi_manque": "Exemple à 3 vidéos seulement.",
+  "resume": [
+    "12 comptes lus, 0 à re-scanner, 3 vidéos retenues.",
+    "Meilleure : @exemple.coach, 18x sa médiane, note 84.",
+    "Format du jour : « moi vs moi » (double rôle, une lumière par personnage)."
+  ],
+  "formats_a_refaire": [
+    {
+      "titre": "Moi vs moi",
+      "hook": "Toi en janvier contre toi en juin si tu postes tous les jours.",
+      "temps": ["Le toi qui hésite, lumière froide", "Le toi qui a posté 150 vidéos, lumière chaude", "Le chiffre qui change tout, face caméra"],
+      "cta": "Commente ONE et je t'envoie mon plan de 30 jours",
+      "etage": "TOFU",
+      "duree": "15 min",
+      "lien": "https://www.instagram.com/reel/EXEMPLE001/"
+    }
+  ],
+  "videos": [
+    {"reseau": "Instagram", "compte": "@exemple.coach", "abonnes": 18000, "lien_video": "https://www.instagram.com/reel/EXEMPLE001/", "tiktok": "https://www.tiktok.com/@exemple.coach", "instagram": "https://www.instagram.com/exemple.coach/", "format": "moi vs moi", "vues": 540000, "mediane": 30000, "likes": 48000, "note": 84, "idee": "Toi qui hésites vs toi qui as lancé ton offre", "releve": "07:05"},
+    {"reseau": "TikTok", "compte": "@exemple.business", "abonnes": 42000, "lien_video": "https://www.tiktok.com/@exemple.business/video/7400000000000000000", "tiktok": "https://www.tiktok.com/@exemple.business", "instagram": "", "format": "tier list métiers", "vues": 310000, "mediane": 41000, "likes": 21000, "note": 71, "idee": "Tier list des façons de trouver ses 3 premiers clients", "releve": "07:12"},
+    {"reseau": "Instagram", "compte": "@exemple.etudiant", "abonnes": 6000, "lien_video": "https://www.instagram.com/reel/EXEMPLE003/", "tiktok": "", "instagram": "https://www.instagram.com/exemple.etudiant/", "format": "écran scindé", "vues": 95000, "mediane": 9000, "likes": 9100, "note": 78, "idee": "Écran scindé : ce que tu fais le soir vs ce que fait celui qui gagne 3 000 €", "releve": "07:15"}
+  ],
+  "ecartees": [{"lien": "https://www.instagram.com/reel/EXEMPLE004/", "raison": "podcast à 2"}],
+  "a_rescanner": [],
+  "comptes_a_ajouter": [{"compte": "@exemple.nouveau", "tiktok": "", "instagram": "https://www.instagram.com/exemple.nouveau/", "pourquoi": "petit compte, 3 vidéos à plus de 10x sa médiane ce mois-ci"}]
+}

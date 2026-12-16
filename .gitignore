@@ -1,0 +1,8 @@
+# Tes fichiers perso ne partent jamais sur GitHub
+Brain/
+veille.json
+*.xlsx
+reponses-*.json
+__pycache__/
+*.pyc
+.DS_Store
