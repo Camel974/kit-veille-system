@@ -12,7 +12,10 @@ for d in "$KIT"/skills/*/; do
 done
 
 PY=""
-if command -v python3 >/dev/null 2>&1; then PY=python3; elif command -v python >/dev/null 2>&1; then PY=python; fi
+# On garde le premier Python qui répond vraiment (sur Windows, « python3 » est souvent un faux raccourci du Microsoft Store).
+for essai in python3 python; do
+  if "$essai" --version 2>&1 | grep -q "Python 3"; then PY="$essai"; break; fi
+done
 if [ -z "$PY" ]; then
   echo; echo "[À FAIRE] Installe Python 3 : https://www.python.org/downloads/ puis relance ce script."
 else

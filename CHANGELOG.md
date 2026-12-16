@@ -2,6 +2,9 @@
 
 Toutes les nouveautés du Kit Veille SYSTEM. Pour mettre à jour : télécharge la nouvelle version et relance l'installateur (ton Brain n'est jamais touché).
 
+## 1.0.1 · 16/12/2026
+- Correction : sur Windows (Git Bash), `installer.sh` prenait le faux `python3` du Microsoft Store et annonçait « Python : OK » alors que rien ne marchait. Il garde maintenant le premier Python qui répond vraiment (`python3`, sinon `python`).
+
 ## 1.0.0 · 16/12/2026
 - Premier kit.
 - `veille-installation` : questionnaire en 4 écrans de boutons (niveau, niche, cible, offre, prix, CA, objectif, réseaux, volume, matériel, formats, langues, heure, concurrents, CTA, exclusions), réponses écrites dans ton Brain, tâche planifiée quotidienne proposée.
